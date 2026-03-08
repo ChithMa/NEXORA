@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA | Premium Apparel</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicon specific tags can go here -->
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">NEXORA</div>
+
+            <div class="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="collections.html" class="nav-link">Collections</a></li>
+                <li><a href="about.html" class="nav-link">Journal</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="login.html" class="nav-link account-link">Sign in</a></li>
+                <li><a href="cart.html" class="nav-link cart">Bag (0)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+            <div class="hero-content">
+            <h1>Elevate Your Essence</h1>
+            <p>Timeless designs crafted for the modern individual.</p>
+            <a href="collections.html" class="cta-button">Explore Collections</a>
+        </div>
+    </section>
+
+    <!-- Featured Collections -->
+    <section id="collections" class="section-padding">
+        <div class="container">
+            <div class="collections-header">
+                <p class="section-subtitle">Curated For You</p>
+                <h2 class="section-title">Latest Collections</h2>
+            </div>
+
+            <div class="collection-grid">
+                <!-- Large Item -->
+                <div class="collection-item large reveal">
+                    <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=1974&auto=format&fit=crop"
+                        alt="Autumn Collection" class="collection-img">
+                    <div class="collection-overlay">
+                        <h3>Autumn Noir</h3>
+                        <a href="#" class="cta-button"
+                            style="background: transparent; color: white; border-color: white;">Shop Now</a>
+                    </div>
+                </div>
+
+                <!-- Regular Item -->
+                <div class="collection-item reveal">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=2020&auto=format&fit=crop"
+                        alt="Summer Edit" class="collection-img">
+                    <div class="collection-overlay">
+                        <h3>Summer Edit</h3>
+                        <p>Light &amp; Breezy</p>
+                    </div>
+                </div>
+
+                <!-- Regular Item -->
+                <div class="collection-item reveal">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=2070&auto=format&fit=crop"
+                        alt="Accessories" class="collection-img">
+                    <div class="collection-overlay">
+                        <h3>Accessories</h3>
+                        <p>The Perfect Finish</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About/Editorial Section -->
+    <section id="about" class="section-padding" style="background-color: var(--color-white);">
+        <div class="container">
+            <div class="about-grid reveal">
+                <div class="about-content">
+                    <p class="section-subtitle">Our Story</p>
+                    <h2>Crafted with Conscience</h2>
+                    <p style="color: var(--color-text-light); margin-bottom: 2rem;">
+                        Nexora was born from a desire to merge high-fashion aesthetics with sustainable practices.
+                        Every stitch tells a story of ethical production and premium quality materials. We don't just
+                        sell clothes; we offer a lifestyle of understated elegance.
+                    </p>
+                    <a href="about.html" class="cta-button"
+                        style="color: var(--color-primary); border-color: var(--color-primary);">Read Our Journal</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?q=80&w=2070&auto=format&fit=crop"
+                        alt="Our Atelier">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-box reveal">
+                    <div class="feature-icon">✦</div>
+                    <h3>Premium Quality</h3>
+                    <p>Sourced from the finest mills in Italy and Japan.</p>
+                </div>
+
+                <div class="feature-box reveal">
+                    <div class="feature-icon">✈</div>
+                    <h3>Global Shipping</h3>
+                    <p>Complimentary express delivery on orders over $200.</p>
+                </div>
+
+                <div class="feature-box reveal">
+                    <div class="feature-icon">↺</div>
+                    <h3>Lifetime Care</h3>
+                    <p>We offer repair services to keep your pieces forever.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section-padding" style="background-color: #e5e5e5;">
+        <div class="container">
+            <div class="newsletter-content reveal" style="text-align: center; max-width: 600px; margin: 0 auto;">
+                <h2>Join The Circle</h2>
+                <p style="margin-bottom: 2rem;">First access to new drops and private sales.</p>
+                <form class="newsletter-form" style="display: flex; gap: 10px;">
+                    <input type="email" placeholder="Your email address" required
+                        style="flex: 1; padding: 1rem; border: none; outline: none;">
+                    <button type="submit" class="cta-button"
+                        style="background: var(--color-primary); color: white; border: none;">Sign Up</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 4rem;">
+                <div class="footer-section">
+                    <h4>Nexora</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Boutiques</h4>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 1rem;">123 Fashion Ave,<br>New York, NY 10012
+                    </p>
+                    <p style="color: rgba(255,255,255,0.7);">+1 (212) 555-0199</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                        <li><a href="#">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NEXORA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

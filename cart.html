@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA | Cart</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">NEXORA</div>
+
+            <div class="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="collections.html" class="nav-link">Collections</a></li>
+                <li><a href="about.html" class="nav-link">Journal</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="login.html" class="nav-link account-link">Sign in</a></li>
+                <li><a href="cart.html" class="nav-link cart">Bag (0)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="section-padding cart-page">
+        <div class="container" style="max-width:1100px; margin:0 auto;">
+            <h2>Your Bag</h2>
+
+            <div class="cart-grid" style="margin-top:1.25rem; gap:1.5rem; display:grid; grid-template-columns: 1fr 360px; align-items:start;">
+                <div class="cart-items">
+                    <div class="cart-actions" style="display:flex; justify-content:space-between; align-items:center; gap:1rem;">
+                        <div id="cart-empty" style="display:none;">Your bag is empty.</div>
+                        <div style="display:flex; gap:0.5rem;">
+                            <a href="shop.html" class="cta-button" id="continue-shopping">Continue shopping</a>
+                            <button class="cta-button" id="clear-cart-btn" type="button">Clear bag</button>
+                        </div>
+                    </div>
+
+                    <div id="cart-contents" style="margin-top:1rem;"></div>
+                </div>
+
+                <aside class="cart-summary" id="cart-summary">
+                    <h3>Order Summary</h3>
+                    <div id="summary-items" style="margin-top:1rem;"></div>
+                    <div id="summary-total" style="margin-top:1rem; font-weight:700; font-size:1.1rem;"></div>
+                    <div style="margin-top:1.25rem; display:flex; gap:0.5rem;">
+                        <button id="checkout-btn" class="cta-button" style="flex:1;">Checkout</button>
+                        <a href="shop.html" class="cta-button" style="flex:1; background:transparent; border-color:var(--color-primary);">Continue</a>
+                    </div>
+                </aside>
+            </div>
+
+            <div id="checkout-section" style="margin-top:2rem; display:none;">
+                <h3>Checkout</h3>
+                <form id="checkout-form" style="display:flex; flex-direction:column; gap:1rem; max-width:400px;">
+                    <input type="text" name="name" placeholder="Full name" required style="padding:1rem;">
+                    <input type="email" name="email" placeholder="Email" required style="padding:1rem;">
+                    <input type="text" name="address" placeholder="Shipping address" required style="padding:1rem;">
+                    <button type="submit" class="cta-button" style="width:180px;">Place Order</button>
+                </form>
+            </div>
+
+            <div id="order-success" style="display:none; margin-top:1rem; color:green;">Order placed successfully! Thank you.</div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 4rem;">
+                <div class="footer-section">
+                    <h4>Nexora</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Boutiques</h4>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 1rem;">123 Fashion Ave,<br>New York, NY 10012
+                    </p>
+                    <p style="color: rgba(255,255,255,0.7);">+1 (212) 555-0199</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                        <li><a href="#">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NEXORA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

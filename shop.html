@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA | Shop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">NEXORA</div>
+
+            <div class="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="collections.html" class="nav-link">Collections</a></li>
+                <li><a href="about.html" class="nav-link">Journal</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="login.html" class="nav-link account-link">Sign in</a></li>
+                <li><a href="cart.html" class="nav-link cart">Bag (0)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="section-padding">
+        <div class="container">
+            <div class="collections-header">
+                <p class="section-subtitle">Shop</p>
+                <h2 class="section-title">Shop Our Pieces</h2>
+            </div>
+
+            <div class="shop-toolbar" style="display:flex; gap:1rem; align-items:center; margin-bottom:1.5rem; flex-wrap:wrap;">
+                <input id="product-search" type="search" placeholder="Search products" style="padding:0.75rem; flex:1; min-width:180px;">
+                <select id="product-sort" style="padding:0.75rem;">
+                    <option value="default">Sort: Featured</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                </select>
+                <div style="margin-left:auto; color:var(--color-text-light);">Showing <span id="product-count">3</span> products</div>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-item">
+                    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=2000&auto=format&fit=crop" alt="Wool Coat">
+                    <h3>Wool Coat</h3>
+                    <div style="display:flex; justify-content:space-between; align-items:center; gap:1rem;">
+                        <p class="price">$240.00</p>
+                        <button class="cta-button add-to-cart" data-id="coat-001" data-name="Wool Coat" data-price="240" data-image="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=2000&auto=format&fit=crop">Add to bag</button>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <img src="https://images.unsplash.com/photo-1520975916220-3a4a7e7f2b2b?q=80&w=2000&auto=format&fit=crop" alt="Silk Shirt">
+                    <h3>Silk Shirt</h3>
+                    <div style="display:flex; justify-content:space-between; align-items:center; gap:1rem;">
+                        <p class="price">$120.00</p>
+                        <button class="cta-button add-to-cart" data-id="shirt-002" data-name="Silk Shirt" data-price="120" data-image="https://images.unsplash.com/photo-1520975916220-3a4a7e7f2b2b?q=80&w=2000&auto=format&fit=crop">Add to bag</button>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?q=80&w=2000&auto=format&fit=crop" alt="Leather Tote">
+                    <h3>Leather Tote</h3>
+                    <div style="display:flex; justify-content:space-between; align-items:center; gap:1rem;">
+                        <p class="price">$180.00</p>
+                        <button class="cta-button add-to-cart" data-id="tote-003" data-name="Leather Tote" data-price="180" data-image="https://images.unsplash.com/photo-1514996937319-344454492b37?q=80&w=2000&auto=format&fit=crop">Add to bag</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 4rem;">
+                <div class="footer-section">
+                    <h4>Nexora</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Boutiques</h4>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 1rem;">123 Fashion Ave,<br>New York, NY 10012
+                    </p>
+                    <p style="color: rgba(255,255,255,0.7);">+1 (212) 555-0199</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                        <li><a href="#">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NEXORA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
